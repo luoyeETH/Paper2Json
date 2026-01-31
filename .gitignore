@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+env/
+
+# Env files / secrets
+.env
+
+# Logs and runtime output
+logs/
+output/
+*.log
+
+# Local data files
+*.pdf
+
+# Tooling / editor
+.vscode/
+.idea/
+.claude/
+.DS_Store
