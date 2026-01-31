@@ -28,6 +28,10 @@ output/
 # Local data files
 *.pdf
 
+# Local docs/workflow (keep only README in repo)
+docs/
+WORKFLOW.md
+
 # Tooling / editor
 .vscode/
 .idea/
